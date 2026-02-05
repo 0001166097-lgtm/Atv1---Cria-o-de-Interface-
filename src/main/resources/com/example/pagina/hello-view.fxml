@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.TextField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="444.0" prefWidth="853.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Text layoutX="145.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bem vindo ao maior softwere de conversão de temperatura" textAlignment="CENTER" wrappingWidth="559.25">
+         <font>
+            <Font name="Consolas" size="22.0" />
+         </font>
+      </Text>
+      <Text layoutX="176.0" layoutY="140.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Precisamos que você nos diga qual temperatura deseja converter:" textAlignment="CENTER" wrappingWidth="496.25">
+         <font>
+            <Font name="Consolas" size="16.0" />
+         </font>
+      </Text>
+      <RadioButton layoutX="344.0" layoutY="184.0" mnemonicParsing="false" text="De Celsius para Fahrenheit">
+         <toggleGroup>
+            <ToggleGroup fx:id="segunda" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton layoutX="344.0" layoutY="217.0" mnemonicParsing="false" text="De Fahrenheit para Celsius " toggleGroup="$segunda" />
+      <Text layoutX="56.0" layoutY="307.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Escreva para a conversão acontecer:" wrappingWidth="314.25">
+         <font>
+            <Font name="Consolas" size="16.0" />
+         </font>
+      </Text>
+      <TextField floatText="De ... para ..." layoutX="370.0" layoutY="275.0" />
+   </children>
+</Pane>
